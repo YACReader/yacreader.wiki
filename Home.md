@@ -5,7 +5,7 @@
 3. [How To Know If YACReader Is Right For You?](https://github.com/c0deRae/yacreader/wiki/_new#how-to-know-if-yacreader-is-right-for-you)
 
 ## What is YACReader?
-YACReader is a comic reader and manager for Windows, macOS, Linux and other platforms.
+YACReader is a comic reader and manager for Windows, macOS, Linux, iOS and other platforms.
 
 ## What Does YACReader Do?
 It allows you to display digital comics on whatever platform you choose. Issues are typically compressed into a zipped file containing images of each comic page. YACReader presents this zipped file on your screen as you would typically read a physical comic book with navigation options and more.
